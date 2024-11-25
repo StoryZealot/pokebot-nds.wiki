@@ -21,3 +21,5 @@ The Roamers mode is used to hunt the following:
 * **Legendary Beasts:** before you step down the ledge in the basement.
 * **Eon Duo:** before you exit the Pokémon Fan Club.
 * **Forces of Nature:** before you exit the house.
+
+Consider watching one of the many videos available online of these hunts if you need a more visual representation.
